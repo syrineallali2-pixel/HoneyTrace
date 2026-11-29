@@ -2,9 +2,10 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
-import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+import {AccessControlEnumerable} from
+    "@openzeppelin/contracts/access/extensions/AccessControlEnumerable.sol";
 
-contract HoneyTrace is AccessControl {
+contract HoneyTrace is AccessControlEnumerable {
 
     // ==========================================
     // 1. STAKEHOLDER ROLES
