@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: honeytrace-api
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.0.0
+      - key: CHAIN_RPC_URL
+        sync: false
+      - key: HONEYTRACE_ADDRESS
+        sync: false
+      - key: EXPECTED_CHAIN_ID
+        value: "11155111"
+      - key: SYNC_START_BLOCK
+        sync: false
+      - key: SYNC_CONFIRMATIONS
+        value: "12"
+      - key: SYNC_RANGE_SIZE
+        value: "1000"
+      - key: SYNC_INTERVAL_MS
+        value: "5000"
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_URL_UNPOOLED
+        sync: false

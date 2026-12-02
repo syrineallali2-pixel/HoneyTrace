@@ -1,5 +1,6 @@
 # Node modules
 /node_modules
+/backend/node_modules
 
 # Compilation output
 /dist
@@ -18,8 +19,11 @@
 
 # Environment files
 .env
+.env.local
 .env.*
 !.env.example
+!.env.local.example
+!.env.production.example
 
 # Hardhat coverage reports
 /coverage
@@ -29,3 +33,4 @@
 
 # Snapshot cheatcodes output
 /snapshots
+.neon

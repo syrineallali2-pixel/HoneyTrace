@@ -1,0 +1,22 @@
+{
+  "name": "honeytrace-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env.local src/server.js",
+    "dev": "node --watch --env-file-if-exists=.env.local src/server.js",
+    "migrate": "node --env-file-if-exists=.env.local scripts/migrate.js",
+    "sync:once": "node --env-file-if-exists=.env.local scripts/sync-once.js",
+    "test:sync": "node --test test/synchronizer-reorg.test.js",
+    "test:db": "node --env-file-if-exists=.env.local scripts/db-smoke-test.js"
+  },
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
+  }
+}
